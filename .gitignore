@@ -1,0 +1,12 @@
+build*/
+.vs/
+.vscode/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.user
+CMakeCache.txt
+CMakeFiles/
+Thumbs.db
+.DS_Store
