@@ -1,0 +1,4 @@
+Custom jungle edge assembled in Blender as one imported textured environment model.
+Each palm is individually varied; fronds and undergrowth are modelled geometry.
+Leaf surface is a baked Blender material. Bark uses Poly Haven fine_grained_wood (CC0).
+https://polyhaven.com/a/fine_grained_wood
