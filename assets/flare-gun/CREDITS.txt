@@ -1,0 +1,1 @@
+Lowpoly PBR Flare Gun by Mikhail Bakhirev (soi), Cubebrush. User-supplied archive. https://cubebrush.co/soi/products/oysrg/lowpoly-pbr-flare-gun . Basic licence: personal/non-commercial use. Original long gun, long flare round and BaseColor texture retained. C++ preview adds aim, trigger/hammer movement, recoil, glowing flare and automatic reset.
