@@ -1,0 +1,6 @@
+Vintage Industrial Control Panels by Mad_Lobster_Workshop
+https://sketchfab.com/3d-models/vintage-industrial-control-panels-fa873b30cd174dbb9f77ada367ae1780
+License: Creative Commons Attribution (CC BY).
+https://creativecommons.org/licenses/by/4.0/
+Changes: exported designs A, B and C from the supplied Blender source to FBX;
+relinked the supplied colour textures and resized/placed the models in the Swan scene.
