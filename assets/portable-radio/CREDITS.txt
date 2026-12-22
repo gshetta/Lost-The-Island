@@ -1,0 +1,1 @@
+Portable radio for communication by koshelenok. User-supplied Sketchfab archive. Source: https://sketchfab.com/3d-models/portable-radio-for-communication-5d5a3ac74879425f87db26353b06df67 . Original FBX and base-colour texture retained. Top knob separated in C++ for tuning animation.
