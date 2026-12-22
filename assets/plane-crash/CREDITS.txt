@@ -1,0 +1,1 @@
+Plane Crash by Shredder, RenderHub. User-supplied archive. Source: https://www.renderhub.com/shredder/plane-crash . Only Burnt_Plane and its textures are used; supplied people and ground are excluded. Prepared copy reduces geometry for real-time rendering; original FBX retained.
