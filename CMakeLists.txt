@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.25)
 project(LOST_The_Island LANGUAGES CXX)
-set(LAB "C:/Users/HP/Downloads/Lab 4 Template - 3D models (1)/Template" CACHE PATH "Original OpenGL lab dependency directory")
+set(LAB "${CMAKE_CURRENT_SOURCE_DIR}/external")
 enable_language(C)
 add_executable(LostIsland
     src/01_Core/main.cpp
@@ -68,10 +68,12 @@ add_executable(LostIsland
     src/03_Swan/vaccine_animation.cpp
     "${LAB}/src/glad.c")
 target_compile_features(LostIsland PRIVATE cxx_std_17)
-target_include_directories(LostIsland PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}" "${LAB}/include" "${LAB}/External/include")
+target_include_directories(LostIsland PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}" "${LAB}/include")
 target_link_libraries(LostIsland PRIVATE "${LAB}/lib/assimp-vc143-mt.lib" "${LAB}/lib/glfw3.lib" opengl32)
 set_property(TARGET LostIsland PROPERTY MSVC_RUNTIME_LIBRARY MultiThreadedDLL)
 add_custom_command(TARGET LostIsland POST_BUILD
- COMMAND ${CMAKE_COMMAND} -E copy_if_different "${LAB}/x64/Debug/assimp-vc143-mt.dll" "$<TARGET_FILE_DIR:LostIsland>")
+ COMMAND ${CMAKE_COMMAND} -E copy_if_different "${LAB}/bin/assimp-vc143-mt.dll" "$<TARGET_FILE_DIR:LostIsland>")
 add_custom_target(run_game COMMAND "$<TARGET_FILE:LostIsland>" DEPENDS LostIsland WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}")
+
+
 
