@@ -10,3 +10,4 @@ CMakeCache.txt
 CMakeFiles/
 Thumbs.db
 .DS_Store
+!assets/**/*.obj

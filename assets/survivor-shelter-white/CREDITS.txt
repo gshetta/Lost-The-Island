@@ -1,0 +1,7 @@
+Custom low, wide survivor shelter made in Blender and exported as FBX.
+Dimensions approximately 5.3 x 2.8 x 2.3 metres, excluding guy ropes.
+Fabric colour variants baked from a textured Blender material.
+Poly Haven texture sources (CC0):
+https://polyhaven.com/a/fine_grained_wood
+https://polyhaven.com/a/denim_fabric_04
+Preparation scripts are outside the C++ game; Blender/Python are not runtime dependencies.

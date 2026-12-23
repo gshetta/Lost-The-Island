@@ -1,0 +1,13 @@
+Desk Lamp by crow (crow.bite), CC Attribution.
+https://sketchfab.com/3d-models/desk-lamp-ebbe7f6027364a35a266e2cc1d8974b4
+Changes: resized and oriented beside the computer, warm spotlight added.
+
+Bookshelf, Dark Wood w/ books by Tigrotto, CC Attribution.
+https://sketchfab.com/3d-models/bookshelf-dark-wood-w-books-38e1654d4ec5464da1734dd315c61867
+Changes: resized and placed on the opposite wall.
+
+Office Chair - Low Poly 3D Model by sktchfbe.
+https://sketchfab.com/3d-models/office-chair-low-poly-3d-model-b9f97db5c2c64fd29aaa35a9499400b3
+Changes: converted from the supplied Collada source to FBX; presentation floor
+and dense stitch mesh excluded; mesh density reduced; texture links restored.
+See original asset pages for their license terms.

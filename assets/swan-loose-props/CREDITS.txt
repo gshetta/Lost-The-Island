@@ -1,0 +1,1 @@
+Supplemental paper, bound book and hollow handled mug modeled locally as external OBJ assets. Smoke uses a procedural shader, not a downloaded model.

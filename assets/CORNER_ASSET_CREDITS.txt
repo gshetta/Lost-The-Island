@@ -1,0 +1,12 @@
+Bunker Door by Skotchet (Skotcher), CC Attribution.
+https://sketchfab.com/3d-models/bunker-door-153c7436da9b47e59f7539c1c54104f1
+Changes: resized and oriented in the Swan scene.
+
+Steampunk pipes and valves by Sybren Westendorp (sybriart), CC Attribution.
+https://sketchfab.com/3d-models/steampunk-pipes-and-valves-9d0d9bd35e1744a4a7b258299c0cffaa
+Changes: original sections assembled into a pipe run; valve wheel tinted red.
+
+Classic Movie Projector by ItsKrish7.
+https://sketchfab.com/3d-models/classic-movie-projector-daa97eae2e9f45fa8835dd8793c2b7fa
+Changes: converted from the supplied GLB to FBX, reduced mesh density, relinked textures, resized and placed.
+See original asset pages for their license terms.
